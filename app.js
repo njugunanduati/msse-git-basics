@@ -1,1 +1,1 @@
-console.log("Hello Worl!");
+alert("uh-oh!")
